@@ -39,3 +39,6 @@ The game is modularized into several key components[cite: 1]:
 Once your dependencies are installed, you can launch the game using `uv run`:
 ```bash
 uv run main.py
+```
+
+![Screenshot](assets/img.png)
